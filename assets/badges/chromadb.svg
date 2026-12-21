@@ -1,1 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="98" height="30" role="img" aria-label="ChromaDB"><title>ChromaDB</title><rect width="98" height="30" rx="6" fill="#FF6F61"/><rect x="10" y="11" width="7" height="7" rx="2" fill="#fff" opacity=".75"/><text x="56.0" y="19.5" text-anchor="middle" fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="12" font-weight="600">ChromaDB</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="30" role="img" aria-label="ChromaDB">
+  <title>ChromaDB</title>
+  <rect width="98" height="30" rx="6" fill="#FF6F61" />
+  <svg fill="none" viewBox="0 0 24 24" id="Chroma--Streamline-Svg-Logos" height="16" width="16" x="8" y="7" preserveAspectRatio="xMidYMid meet">
+    <desc>
+    Chroma Streamline Icon: https://streamlinehq.com
+  </desc>
+    <path fill="#ffde2d" d="M15.916575 19.52c4.326225 0 7.833325 -3.3668 7.833325 -7.519975 0 -4.153175 -3.5071 -7.519975 -7.833325 -7.519975 -4.326225 0 -7.833325 3.3668 -7.833325 7.519975 0 4.153175 3.5071 7.519975 7.833325 7.519975Z" stroke-width="0.25" />
+    <path fill="#327eff" d="M8.083325 19.52c4.326225 0 7.833325 -3.3668 7.833325 -7.519975 0 -4.153175 -3.5071 -7.519975 -7.833325 -7.519975C3.7571 4.48005 0.25 7.84685 0.25 12.000025 0.25 16.1532 3.7571 19.52 8.083325 19.52Z" stroke-width="0.25" />
+    <path fill="#ff6446" d="M15.916625 12.000025c0 4.1532 -3.507125 7.519925 -7.833375 7.519925V12.000025h7.833375Zm-7.833375 0c0 -4.153175 3.5071 -7.519975 7.833375 -7.519975v7.519975H8.08325Z" stroke-width="0.25" />
+  </svg>
+  <text x="29" y="19.5" text-anchor="start" fill="#fff" font-family="Verdana,Arial,sans-serif" font-size="12" font-weight="600">ChromaDB</text>
+</svg>
